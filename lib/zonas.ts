@@ -4,6 +4,7 @@ import { getCctNumeroRegex } from "./raf-config";
  * Mapeo de escuelas (por número) a zona.
  * Poblar cuando se conozca la asignación escuela → zona.
  */
+/** Pendiente: el acomodo de zonas de generales llega en un archivo aparte. */
 export const ESCUELA_A_ZONA: Record<number, number> = {};
 
 /** Zonas que tienen al menos una escuela en el sistema */
