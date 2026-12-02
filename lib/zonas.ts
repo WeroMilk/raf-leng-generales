@@ -4,8 +4,31 @@ import { getCctNumeroRegex } from "./raf-config";
  * Mapeo de escuelas (por número) a zona.
  * Poblar cuando se conozca la asignación escuela → zona.
  */
-/** Pendiente: el acomodo de zonas de generales llega en un archivo aparte. */
-export const ESCUELA_A_ZONA: Record<number, number> = {};
+export const ESCUELA_A_ZONA: Record<number, number> = {
+  4: 7003,
+  5: 7003,
+  10: 7003,
+  35: 7003,
+  7: 7004,
+  17: 7004,
+  25: 7004,
+  32: 7004,
+  2: 7005,
+  22: 7005,
+  31: 7005,
+  45: 7005,
+  33: 7005,
+  28: 7009,
+  37: 7009,
+  43: 7009,
+  3: 7010,
+  12: 7010,
+  21: 7010,
+  40: 7010,
+  29: 7011,
+  34: 7011,
+  14: 7011,
+};
 
 /** Zonas que tienen al menos una escuela en el sistema */
 export const ZONAS_CON_ESCUELAS = [...new Set(Object.values(ESCUELA_A_ZONA))].sort((a, b) => a - b);
